@@ -1,0 +1,13 @@
+
+.card{
+    height: 100%;
+}
+
+.card img{
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-body{
+    text-align: center;
+}
